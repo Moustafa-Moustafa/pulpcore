@@ -1,0 +1,1 @@
+Checkpoint timestamp redirects now work for paths that contain '#', '?' or '%'.
